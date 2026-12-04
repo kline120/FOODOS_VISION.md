@@ -1,1 +1,1 @@
-console.log("FoodOS inventory loaded");
+alert("FoodOS inventory loaded");
