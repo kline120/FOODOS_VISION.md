@@ -1,1 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodOS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,.1);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+            gap: 15px;
+        }
+
+        .stat {
+            font-size: 28px;
+            font-weight: bold;
+            color: #1e40af;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #166534;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🍳 FoodOS</h1>
+<p>Your Household Food Operating System</p>
+
+<div class="grid">
+
+    <div class="card">
+        <h3>Raw Ingredients</h3>
+        <div class="stat">214</div>
+    </div>
+
+    <div class="card">
+        <h3>Prepared Components</h3>
+        <div class="stat">12</div>
+    </div>
+
+    <div class="card">
+        <h3>Prepared Meals</h3>
+        <div class="stat">19</div>
+    </div>
+
+    <div class="card">
+        <h3>Freezer Servings</h3>
+        <div class="stat">36</div>
+    </div>
+
+</div>
+
+<div class="card">
+    <h2>Storage Locations</h2>
+
+    <ul>
+        <li>Hall Pantry</li>
+        <li>Kitchen Cabinets</li>
+        <li>Kitchen Fridge</li>
+        <li>Kitchen Freezer</li>
+        <li>Garage Fridge</li>
+        <li>Garage Freezer</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>Quick Actions</h2>
+
+    <button onclick="showMessage('Added Original Cream Cheese to Kitchen Fridge')">
+        Add Food
+    </button>
+
+    <button onclick="showMessage('Chicken Alfredo cooked. Ingredients deducted.')">
+        Cook Recipe
+    </button>
+
+    <button onclick="showMessage('3 servings moved to Garage Freezer')">
+        Freeze Meal
+    </button>
+
+    <div id="message"></div>
+
+</div>
+
+<script>
+    function showMessage(text) {
+        document.getElementById('message').innerText = text;
+    }
+</script>
+
+</body>
+</html>
