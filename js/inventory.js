@@ -2,12 +2,13 @@ const purchasesBtn = document.getElementById("purchasesBtn");
 
 purchasesBtn.addEventListener("click", function() {
 
-    const purchasesScreen = document.getElementById("purchases-screen");
+    const purchasesScreen =
+        document.getElementById("purchases-screen");
 
     purchasesScreen.style.display = "block";
 
-    purchasesScreen.scrollIntoView({
-        behavior: "smooth"
-    });
+    purchasesScreen.style.backgroundColor = "yellow";
+
+    alert("Found purchases screen!");
 
 });
