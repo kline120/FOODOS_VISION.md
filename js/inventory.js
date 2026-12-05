@@ -1,7 +1,13 @@
-alert("JavaScript loaded");
-
 const purchasesBtn = document.getElementById("purchasesBtn");
 
 purchasesBtn.addEventListener("click", function() {
-    alert("Purchases button clicked!");
+
+    const purchasesScreen = document.getElementById("purchases-screen");
+
+    purchasesScreen.style.display = "block";
+
+    purchasesScreen.scrollIntoView({
+        behavior: "smooth"
+    });
+
 });
