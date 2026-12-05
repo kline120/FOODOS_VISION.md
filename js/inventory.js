@@ -1,15 +1,16 @@
 const dashboardBtn = document.getElementById("dashboardBtn");
 const purchasesBtn = document.getElementById("purchasesBtn");
 
-const dashboardScreen = document.getElementById("dashboard-screen");
-const purchasesScreen = document.getElementById("purchases-screen");
-
-purchasesBtn.addEventListener("click", function() {
-    dashboardScreen.style.display = "none";
-    purchasesScreen.style.display = "block";
+dashboardBtn.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
 });
 
-dashboardBtn.addEventListener("click", function() {
-    purchasesScreen.style.display = "none";
-    dashboardScreen.style.display = "block";
+purchasesBtn.addEventListener("click", function() {
+    document.getElementById("purchases-screen")
+        .scrollIntoView({
+            behavior: "smooth"
+        });
 });
