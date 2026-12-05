@@ -1,7 +1,7 @@
+alert("JavaScript loaded");
+
 const purchasesBtn = document.getElementById("purchasesBtn");
 
 purchasesBtn.addEventListener("click", function() {
-
-    document.getElementById("purchases-screen").style.display = "block";
-
+    alert("Purchases button clicked!");
 });
